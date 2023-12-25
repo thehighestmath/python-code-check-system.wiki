@@ -1,6 +1,7 @@
 Technologies:
 
 - python
+- pytest
 - flask/django
 - telegram api?
 - docker
