@@ -2,7 +2,8 @@ Technologies:
 
 - python
 - pytest
-- flask/django
+- django
+- kafka/rabbitmq
 - telegram api?
 - docker
 - postgresql
