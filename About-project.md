@@ -3,11 +3,11 @@ Technologies:
 - python
 - pytest
 - django
-- kafka/rabbitmq
+- celery
+- redis
 - telegram api?
 - docker
 - postgresql
-- redis
 - yandex object storage
 
 
